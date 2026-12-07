@@ -1,0 +1,6 @@
+{
+  "name": "The Maison Dental",
+  "description": "Multi-speciality dental clinic in Bandra West, Mumbai led by Dr. Ashna Godhwani (BDS), offering general, restorative, orthodontic, and cosmetic dentistry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
